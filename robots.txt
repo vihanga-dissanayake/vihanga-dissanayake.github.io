@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vihanga-dissanayake.github.io/sitemap.xml
